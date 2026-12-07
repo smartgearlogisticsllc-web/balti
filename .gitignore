@@ -1,0 +1,22 @@
+# Python / Backend
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/temp_downloads/
+
+# Node / Frontend / Netlify
+.netlify/
+frontend/.netlify/
+frontend/node_modules/
+node_modules/
+frontend/.next/
+frontend/out/
+coverage/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example

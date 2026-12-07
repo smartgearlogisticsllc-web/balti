@@ -1,0 +1,18 @@
+# Render.com Blueprint — Free Cloud Deployment for Balti Backend (Python + FastAPI + FFmpeg)
+services:
+  - type: web
+    name: balti-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: TEMP_FILE_TTL_SECONDS
+        value: "900"
+      - key: COMPLIANCE_MODE
+        value: standard
